@@ -1,20 +1,27 @@
 {
- "updated": "2026-11-28T17:36",
+ "updated": "2026-11-28T23:44",
  "last7days_trusted": {
   "ts": {
+   "Adilabad": {
+    "health": 2,
+    "education": 1,
+    "agri": 2,
+    "other": 1,
+    "sanitation": 1
+   },
    "(state-wide / unknown)": {
-    "other": 295,
-    "agri": 52,
-    "roads": 17,
-    "water": 32,
+    "education": 49,
+    "other": 296,
+    "agri": 55,
+    "roads": 18,
+    "water": 30,
     "women": 5,
     "health": 25,
-    "education": 45,
     "livelihood": 9,
-    "power": 18,
-    "nutrition": 13,
+    "power": 17,
+    "nutrition": 12,
     "iddocs": 2,
-    "sanitation": 9,
+    "sanitation": 8,
     "elderly": 11,
     "social": 3,
     "disaster": 5,
@@ -36,13 +43,8 @@
     "water": 1,
     "housing": 1
    },
-   "Adilabad": {
-    "education": 1,
-    "agri": 2,
-    "other": 1,
-    "sanitation": 1
-   },
    "Nalgonda": {
+    "elderly": 1,
     "roads": 2,
     "other": 3,
     "sanitation": 1,
@@ -79,6 +81,9 @@
    },
    "Jagtial": {
     "other": 2
+   },
+   "Siddipet": {
+    "other": 1
    },
    "Medak": {
     "agri": 1,
@@ -123,17 +128,17 @@
   },
   "ap": {
    "(state-wide / unknown)": {
+    "other": 282,
+    "health": 33,
+    "education": 39,
+    "agri": 42,
+    "roads": 18,
     "housing": 5,
-    "other": 264,
-    "agri": 40,
     "women": 8,
-    "education": 40,
-    "health": 32,
     "disaster": 13,
     "water": 27,
     "livelihood": 5,
-    "roads": 16,
-    "power": 13,
+    "power": 12,
     "social": 4,
     "sanitation": 4,
     "child": 3,
@@ -141,14 +146,14 @@
     "nutrition": 11,
     "elderly": 1
    },
+   "Visakhapatnam": {
+    "education": 4,
+    "other": 3
+   },
    "Ananthapuramu": {
     "education": 1,
     "other": 3,
     "roads": 2
-   },
-   "Visakhapatnam": {
-    "education": 2,
-    "other": 3
    },
    "Srikakulam": {
     "other": 2,
@@ -159,7 +164,7 @@
    },
    "Krishna": {
     "other": 8,
-    "water": 9
+    "water": 7
    },
    "NTR": {
     "health": 3,
@@ -170,19 +175,23 @@
    "Chittoor": {
     "education": 1
    },
+   "Palnadu": {
+    "other": 5,
+    "agri": 2,
+    "water": 6
+   },
    "Polavaram": {
     "nutrition": 1,
     "power": 1,
     "other": 1
    },
-   "Palnadu": {
-    "agri": 2,
-    "water": 6,
-    "other": 4
-   },
    "Anakapalli": {
     "roads": 2,
     "other": 1
+   },
+   "Guntur": {
+    "other": 7,
+    "education": 1
    },
    "Nandyal": {
     "other": 3,
@@ -194,17 +203,14 @@
     "water": 1,
     "education": 3
    },
-   "Guntur": {
-    "other": 6,
-    "education": 1
+   "Sri Potti Sriramulu Nellore": {
+    "other": 1,
+    "housing": 1
    },
    "Tirupati": {
     "other": 4,
     "water": 1,
     "sanitation": 1
-   },
-   "Sri Potti Sriramulu Nellore": {
-    "housing": 1
    },
    "Vizianagaram": {
     "other": 4,
