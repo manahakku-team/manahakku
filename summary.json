@@ -1,54 +1,154 @@
 {
- "updated": "2026-11-28T23:44",
+ "updated": "2026-11-29T07:37",
  "last7days_trusted": {
-  "ts": {
-   "Adilabad": {
-    "health": 2,
-    "education": 1,
-    "agri": 2,
+  "ap": {
+   "(state-wide / unknown)": {
+    "other": 284,
+    "nutrition": 12,
+    "roads": 21,
+    "agri": 43,
+    "health": 32,
+    "education": 37,
+    "livelihood": 6,
+    "housing": 5,
+    "women": 8,
+    "disaster": 14,
+    "water": 27,
+    "power": 12,
+    "social": 4,
+    "sanitation": 4,
+    "child": 3,
+    "certs": 1,
+    "elderly": 1
+   },
+   "Prakasam": {
+    "other": 2,
+    "roads": 1
+   },
+   "Visakhapatnam": {
+    "education": 4,
+    "other": 3
+   },
+   "Sri Potti Sriramulu Nellore": {
+    "nutrition": 1,
     "other": 1,
+    "housing": 1
+   },
+   "Ananthapuramu": {
+    "education": 1,
+    "other": 2,
+    "roads": 2
+   },
+   "Srikakulam": {
+    "other": 2,
+    "agri": 1
+   },
+   "Palnadu": {
+    "other": 6,
+    "agri": 2,
+    "water": 6
+   },
+   "Kakinada": {
+    "other": 2
+   },
+   "Krishna": {
+    "other": 8,
+    "water": 7
+   },
+   "NTR": {
+    "health": 3,
+    "other": 4,
+    "nutrition": 1,
+    "power": 1
+   },
+   "Chittoor": {
+    "education": 1
+   },
+   "Polavaram": {
+    "nutrition": 1,
+    "power": 1
+   },
+   "Anakapalli": {
+    "roads": 2,
+    "other": 1
+   },
+   "Guntur": {
+    "other": 7,
+    "education": 1
+   },
+   "Nandyal": {
+    "other": 2,
+    "child": 1,
+    "housing": 1
+   },
+   "YSR Kadapa": {
+    "other": 2,
+    "water": 1,
+    "education": 3
+   },
+   "Tirupati": {
+    "other": 4,
+    "water": 1,
     "sanitation": 1
    },
+   "Vizianagaram": {
+    "other": 4,
+    "roads": 1
+   },
+   "Kurnool": {
+    "other": 2
+   },
+   "Dr. B. R. Ambedkar Konaseema": {
+    "other": 1
+   }
+  },
+  "ts": {
    "(state-wide / unknown)": {
-    "education": 49,
-    "other": 296,
-    "agri": 55,
-    "roads": 18,
+    "agri": 59,
+    "other": 287,
+    "education": 52,
+    "roads": 16,
+    "power": 18,
+    "iddocs": 3,
     "water": 30,
     "women": 5,
     "health": 25,
-    "livelihood": 9,
-    "power": 17,
+    "livelihood": 10,
+    "housing": 3,
     "nutrition": 12,
-    "iddocs": 2,
     "sanitation": 8,
     "elderly": 11,
     "social": 3,
-    "disaster": 5,
-    "housing": 2,
+    "disaster": 4,
     "child": 4
    },
-   "Warangal": {
-    "health": 11,
-    "nutrition": 1
-   },
    "Hyderabad": {
+    "water": 2,
     "roads": 2,
-    "other": 20,
+    "other": 19,
     "disaster": 1,
     "health": 2,
     "education": 3,
     "social": 1,
     "sanitation": 1,
-    "water": 1,
     "housing": 1
+   },
+   "Adilabad": {
+    "health": 3,
+    "education": 1,
+    "agri": 2,
+    "other": 1,
+    "sanitation": 1
+   },
+   "Warangal": {
+    "health": 11,
+    "nutrition": 1
    },
    "Nalgonda": {
     "elderly": 1,
     "roads": 2,
     "other": 3,
-    "sanitation": 1,
-    "agri": 2
+    "sanitation": 1
    },
    "Mancherial": {
     "other": 1
@@ -121,106 +221,6 @@
    },
    "Vikarabad": {
     "agri": 1
-   },
-   "Suryapet": {
-    "roads": 1
-   }
-  },
-  "ap": {
-   "(state-wide / unknown)": {
-    "other": 282,
-    "health": 33,
-    "education": 39,
-    "agri": 42,
-    "roads": 18,
-    "housing": 5,
-    "women": 8,
-    "disaster": 13,
-    "water": 27,
-    "livelihood": 5,
-    "power": 12,
-    "social": 4,
-    "sanitation": 4,
-    "child": 3,
-    "certs": 1,
-    "nutrition": 11,
-    "elderly": 1
-   },
-   "Visakhapatnam": {
-    "education": 4,
-    "other": 3
-   },
-   "Ananthapuramu": {
-    "education": 1,
-    "other": 3,
-    "roads": 2
-   },
-   "Srikakulam": {
-    "other": 2,
-    "agri": 1
-   },
-   "Kakinada": {
-    "other": 2
-   },
-   "Krishna": {
-    "other": 8,
-    "water": 7
-   },
-   "NTR": {
-    "health": 3,
-    "other": 4,
-    "nutrition": 1,
-    "power": 1
-   },
-   "Chittoor": {
-    "education": 1
-   },
-   "Palnadu": {
-    "other": 5,
-    "agri": 2,
-    "water": 6
-   },
-   "Polavaram": {
-    "nutrition": 1,
-    "power": 1,
-    "other": 1
-   },
-   "Anakapalli": {
-    "roads": 2,
-    "other": 1
-   },
-   "Guntur": {
-    "other": 7,
-    "education": 1
-   },
-   "Nandyal": {
-    "other": 3,
-    "child": 1,
-    "housing": 1
-   },
-   "YSR Kadapa": {
-    "other": 3,
-    "water": 1,
-    "education": 3
-   },
-   "Sri Potti Sriramulu Nellore": {
-    "other": 1,
-    "housing": 1
-   },
-   "Tirupati": {
-    "other": 4,
-    "water": 1,
-    "sanitation": 1
-   },
-   "Vizianagaram": {
-    "other": 4,
-    "roads": 1
-   },
-   "Kurnool": {
-    "other": 3
-   },
-   "Dr. B. R. Ambedkar Konaseema": {
-    "other": 1
    }
   }
  }
