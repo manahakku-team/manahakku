@@ -1,6 +1,6 @@
-# Mana Hakku daily quality check, 2026-11-30
+# Mana Hakku daily quality check, 2026-12-01
 
-Build: 9420b69 Extend women's safety ideas drive to 29 Nov; any-problem ideas from 30 Nov
+Build: b027ab5 Extend women's safety ideas drive to 2 Dec; any-problem ideas from 3 Dec
 
 ## 1. App logic tests
 ```
@@ -20,7 +20,7 @@ TOTAL 0
 ## 3. Live website, register and data
 ```
 Website
-  OK  / 200 1433025
+  OK  / 200 1433035
   OK  /about.html 200 10376
   OK  /privacy.html 200 19981
   OK  /d/ 200 13148
@@ -39,28 +39,35 @@ Register (read only)
   OK  ap: 14 reports, 0 hidden, newest 2026-11-14
   OK  ts: 1 reports, 0 hidden, newest 2026-10-26
 Data freshness
-  OK  finance data updated 2026-10-26 (35 days ago)
+  OK  finance data updated 2026-10-26 (36 days ago)
 LIVE_BAD 0
 ```
 
 ## 4. Live news check (real Google News through the register)
 ```
-OK   ap te "మాజీ సీఎం గ్రామాల్లో పర్యటించారు" @ East Godavari: 1 naming the district
+OK   ap te "మాజీ సీఎం గ్రామాల్లో పర్యటించారు" @ East Godavari: 2 naming the district
+      - ఎల్లుండి తూర్పు గోదావరి జిల్లాలో వైఎస్‌ జగన్‌ పర్యటన | YS Jagan will tour the East Godavari district Tour deta
       - Deputy CM Pawan Kalyan: నేడు నిడదవోలుకు పవన్‌ కల్యాణ్‌.. ‘అమరజీవి జలధారా’కు శంకుస్థాపన..
-NONE ap en "Drinking water shortage in villages" @ Guntur: 0 naming the district, 1 wider
+OK   ap en "Drinking water shortage in villages" @ Guntur: 2 naming the district
+      - Guntur civic body launches ₹2.7 crore summer action plan to ensure drinking water supply
+      - National Watershed Conference begins in Guntur with call to strengthen rainwater harvesting
 OK   ap en "Road accident on highway" @ Krishna: 8 naming the district
       - 17 Injured in Road Accident Near Pendur in NTR Krishna District
       - Four Killed in Road Accident in Krishna District
       - Lorry driver killed in blaze after road crash in Krishna district
       - Four dead in separate road accidents in NTR, Krishna districts in Andhra Pradesh
-NONE ts en "Doctors absent at government hospital" @ Hyderabad: 0 naming the district
+OK   ts en "Doctors absent at government hospital" @ Hyderabad: 4 naming the district
+      - Hyderabad: Osmania General Hospital’s new Goshamahal complex faces delays, doctors seek faster progress
+      - Doctor shortage, poor emergency care crippling Hyderabad government hospitals, says HRF
+      - Telangana: Hyderabad medical colleges have 71% more doctors than required, Asifabad faces 73% vacancies
+      - SWASA Hospital | Freedom to Breath | Hyderabad | Dr. Vishnu Veerapaneni | RTV
 OK   ts te "రైతుల ఆందోళన" @ Khammam: 2 naming the district
       - Khammam cotton loss: ఖమ్మం జిల్లాలో నిండా మునుగుతున్న పత్తి రైతులు
       - ఖమ్మం జిల్లాపై ‘అర్నబ్‌’ తుపాను ప్రభావం.. జిల్లా వ్యాప్తంగా మోస్తరు వర్షం
 OK   ts en "Floods damage crops" @ Warangal: 8 naming the district
       - Floods Ravage Lowlands as Uplands Face Water Scarcity in Undivided Warangal
       - Warangal, Hanamkonda Steps Up Relief Works After Floods
-      - Rain Damages Crops, Disrupts Transport In Warangal
       - Warangal, Khammam, Nalgonda worst hit as Cyclone Montha leaves trail of ruin; Six lives lost
-NEWS_NONE 2
+      - Cyclone Montha hits Warangal, Hanamkonda hard, colonies inundated
+NEWS_NONE 0
 ```
