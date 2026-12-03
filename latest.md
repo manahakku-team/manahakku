@@ -1,4 +1,4 @@
-# Mana Hakku daily quality check, 2026-12-01
+# Mana Hakku daily quality check, 2026-12-03
 
 Build: b027ab5 Extend women's safety ideas drive to 2 Dec; any-problem ideas from 3 Dec
 
@@ -39,13 +39,14 @@ Register (read only)
   OK  ap: 14 reports, 0 hidden, newest 2026-11-14
   OK  ts: 1 reports, 0 hidden, newest 2026-10-26
 Data freshness
-  OK  finance data updated 2026-10-26 (36 days ago)
+  OK  finance data updated 2026-10-26 (38 days ago)
 LIVE_BAD 0
 ```
 
 ## 4. Live news check (real Google News through the register)
 ```
-OK   ap te "మాజీ సీఎం గ్రామాల్లో పర్యటించారు" @ East Godavari: 2 naming the district
+OK   ap te "మాజీ సీఎం గ్రామాల్లో పర్యటించారు" @ East Godavari: 3 naming the district
+      - నేడు తూర్పు గోదావరి జిల్లాలో వైఎస్ జగన్‌ పర్యటన
       - ఎల్లుండి తూర్పు గోదావరి జిల్లాలో వైఎస్‌ జగన్‌ పర్యటన | YS Jagan will tour the East Godavari district Tour deta
       - Deputy CM Pawan Kalyan: నేడు నిడదవోలుకు పవన్‌ కల్యాణ్‌.. ‘అమరజీవి జలధారా’కు శంకుస్థాపన..
 OK   ap en "Drinking water shortage in villages" @ Guntur: 2 naming the district
@@ -57,14 +58,13 @@ OK   ap en "Road accident on highway" @ Krishna: 8 naming the district
       - Lorry driver killed in blaze after road crash in Krishna district
       - Four dead in separate road accidents in NTR, Krishna districts in Andhra Pradesh
 OK   ts en "Doctors absent at government hospital" @ Hyderabad: 4 naming the district
-      - Hyderabad: Osmania General Hospital’s new Goshamahal complex faces delays, doctors seek faster progress
       - Doctor shortage, poor emergency care crippling Hyderabad government hospitals, says HRF
+      - Gandhi hospital Hyderabad on duty 1st year PG medico assaulted by patient's attendant, doctors protest
       - Telangana: Hyderabad medical colleges have 71% more doctors than required, Asifabad faces 73% vacancies
       - SWASA Hospital | Freedom to Breath | Hyderabad | Dr. Vishnu Veerapaneni | RTV
-OK   ts te "రైతుల ఆందోళన" @ Khammam: 2 naming the district
-      - Khammam cotton loss: ఖమ్మం జిల్లాలో నిండా మునుగుతున్న పత్తి రైతులు
+OK   ts te "రైతుల ఆందోళన" @ Khammam: 1 naming the district
       - ఖమ్మం జిల్లాపై ‘అర్నబ్‌’ తుపాను ప్రభావం.. జిల్లా వ్యాప్తంగా మోస్తరు వర్షం
-OK   ts en "Floods damage crops" @ Warangal: 8 naming the district
+OK   ts en "Floods damage crops" @ Warangal: 7 naming the district
       - Floods Ravage Lowlands as Uplands Face Water Scarcity in Undivided Warangal
       - Warangal, Hanamkonda Steps Up Relief Works After Floods
       - Warangal, Khammam, Nalgonda worst hit as Cyclone Montha leaves trail of ruin; Six lives lost
