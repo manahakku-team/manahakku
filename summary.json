@@ -1,25 +1,29 @@
 {
- "updated": "2026-12-05T18:05",
+ "updated": "2026-12-06T00:11",
  "last7days_trusted": {
   "ap": {
    "(state-wide / unknown)": {
-    "education": 50,
+    "nutrition": 17,
+    "other": 419,
+    "education": 49,
+    "agri": 49,
+    "health": 26,
+    "elderly": 14,
+    "roads": 31,
+    "livelihood": 6,
     "child": 4,
-    "agri": 50,
-    "health": 27,
-    "water": 36,
-    "other": 412,
+    "water": 35,
     "sanitation": 9,
-    "nutrition": 16,
-    "roads": 33,
-    "elderly": 13,
     "housing": 10,
     "social": 2,
-    "women": 30,
+    "women": 29,
     "power": 12,
     "disaster": 5,
-    "livelihood": 6,
-    "certs": 4
+    "certs": 5
+   },
+   "Krishna": {
+    "other": 4,
+    "housing": 1
    },
    "Chittoor": {
     "agri": 5,
@@ -44,10 +48,6 @@
     "education": 1,
     "other": 2
    },
-   "Krishna": {
-    "housing": 1,
-    "other": 3
-   },
    "Nandyal": {
     "other": 2,
     "agri": 1
@@ -55,8 +55,7 @@
    "Prakasam": {
     "child": 1,
     "water": 1,
-    "other": 2,
-    "roads": 1
+    "other": 2
    },
    "NTR": {
     "other": 4,
@@ -111,31 +110,36 @@
    }
   },
   "ts": {
-   "Hyderabad": {
-    "other": 25,
-    "water": 5,
-    "education": 3,
-    "health": 5,
-    "housing": 2
-   },
    "(state-wide / unknown)": {
-    "other": 194,
+    "agri": 61,
+    "other": 221,
+    "education": 48,
+    "water": 17,
+    "livelihood": 7,
     "disaster": 3,
     "health": 21,
-    "water": 16,
-    "education": 49,
-    "agri": 62,
-    "power": 11,
+    "power": 10,
     "housing": 9,
     "social": 8,
     "elderly": 10,
     "women": 4,
-    "livelihood": 6,
     "nutrition": 5,
     "roads": 13,
     "iddocs": 1,
     "sanitation": 4,
     "certs": 5
+   },
+   "Karimnagar": {
+    "power": 1,
+    "other": 2,
+    "health": 1
+   },
+   "Hyderabad": {
+    "other": 26,
+    "water": 5,
+    "education": 3,
+    "health": 5,
+    "housing": 2
    },
    "Bhadradri Kothagudem": {
     "roads": 1,
@@ -144,7 +148,7 @@
     "education": 1
    },
    "Mahabubabad": {
-    "other": 2
+    "other": 3
    },
    "Kumuram Bheem Asifabad": {
     "other": 1,
@@ -158,10 +162,6 @@
    "Jagtial": {
     "other": 1,
     "agri": 1
-   },
-   "Karimnagar": {
-    "other": 2,
-    "health": 1
    },
    "Sangareddy": {
     "other": 1,
@@ -179,6 +179,14 @@
     "roads": 1,
     "sanitation": 1
    },
+   "Ranga Reddy": {
+    "other": 1,
+    "education": 1
+   },
+   "Suryapet": {
+    "other": 1,
+    "education": 1
+   },
    "Medchal–Malkajgiri": {
     "certs": 1
    },
@@ -188,12 +196,6 @@
    },
    "Yadadri Bhuvanagiri": {
     "other": 1
-   },
-   "Ranga Reddy": {
-    "education": 1
-   },
-   "Suryapet": {
-    "education": 1
    },
    "Medak": {
     "agri": 1
@@ -212,8 +214,7 @@
    "Adilabad": {
     "other": 1,
     "agri": 1,
-    "livelihood": 1,
-    "health": 2
+    "livelihood": 1
    },
    "Peddapalli": {
     "education": 1
