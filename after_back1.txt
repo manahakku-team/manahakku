@@ -1,0 +1,1 @@
+    topResumedActivity=ActivityRecord{70185312 u0 org.manahakku.app/.MainActivity t8}

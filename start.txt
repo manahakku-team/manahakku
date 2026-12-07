@@ -1,0 +1,7 @@
+Starting: Intent { cmp=org.manahakku.app/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: org.manahakku.app/.MainActivity
+TotalTime: 1008
+WaitTime: 1063
+Complete
