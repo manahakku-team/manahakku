@@ -1,4 +1,4 @@
-# Mana Hakku daily quality check, 2026-12-07
+# Mana Hakku daily quality check, 2026-12-08
 
 Build: b027ab5 Extend women's safety ideas drive to 2 Dec; any-problem ideas from 3 Dec
 
@@ -39,13 +39,14 @@ Register (read only)
   OK  ap: 14 reports, 0 hidden, newest 2026-11-14
   OK  ts: 1 reports, 0 hidden, newest 2026-10-26
 Data freshness
-  OK  finance data updated 2026-10-26 (42 days ago)
+  OK  finance data updated 2026-10-26 (43 days ago)
 LIVE_BAD 0
 ```
 
 ## 4. Live news check (real Google News through the register)
 ```
-OK   ap te "మాజీ సీఎం గ్రామాల్లో పర్యటించారు" @ East Godavari: 1 naming the district
+OK   ap te "మాజీ సీఎం గ్రామాల్లో పర్యటించారు" @ East Godavari: 2 naming the district
+      - నేడు తూర్పు గోదావరి జిల్లాలో వైఎస్ జగన్‌ పర్యటన
       - Deputy CM Pawan Kalyan: నేడు నిడదవోలుకు పవన్‌ కల్యాణ్‌.. ‘అమరజీవి జలధారా’కు శంకుస్థాపన..
 OK   ap en "Drinking water shortage in villages" @ Guntur: 2 naming the district
       - Guntur civic body launches ₹2.7 crore summer action plan to ensure drinking water supply
@@ -57,12 +58,11 @@ OK   ap en "Road accident on highway" @ Krishna: 8 naming the district
       - Lorry driver killed in blaze after road crash in Krishna district
 OK   ts en "Doctors absent at government hospital" @ Hyderabad: 1 naming the district
       - Doctor shortage, poor emergency care crippling Hyderabad government hospitals, says HRF
-OK   ts te "రైతుల ఆందోళన" @ Khammam: 4 naming the district
+OK   ts te "రైతుల ఆందోళన" @ Khammam: 3 naming the district
       - Khammam cotton loss: ఖమ్మం జిల్లాలో నిండా మునుగుతున్న పత్తి రైతులు
-      - Khammam: ప్రభుత్వ నిర్లక్ష్యంతోనే రైతుల కష్టాలు – పువ్వాడ అజయ్ కుమార్
       - తుఫాన్‌తో ఖమ్మం అతలాకుతలం.. గల్లంతైన రెస్క్యూ సిబ్బందిలో 10 మంది సేఫ్.. మరొకరి కోసం గాలింపు
       - ఖమ్మం జిల్లాపై ‘అర్నబ్‌’ తుపాను ప్రభావం.. జిల్లా వ్యాప్తంగా మోస్తరు వర్షం
-OK   ts en "Floods damage crops" @ Warangal: 6 naming the district
+OK   ts en "Floods damage crops" @ Warangal: 7 naming the district
       - Floods Ravage Lowlands as Uplands Face Water Scarcity in Undivided Warangal
       - Warangal, Hanamkonda Steps Up Relief Works After Floods
       - Warangal, Khammam, Nalgonda worst hit as Cyclone Montha leaves trail of ruin; Six lives lost
