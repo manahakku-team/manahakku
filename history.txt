@@ -40,3 +40,4 @@
 2026-12-08 screens=0 live=0 news_none=0
 2026-12-09 screens=0 live=1 news_none=1
 2026-12-10 screens=0 live=0 news_none=1
+2026-12-11 screens=0 live=0 news_none=0
