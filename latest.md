@@ -1,4 +1,4 @@
-# Mana Hakku daily quality check, 2026-12-11
+# Mana Hakku daily quality check, 2026-12-12
 
 Build: b027ab5 Extend women's safety ideas drive to 2 Dec; any-problem ideas from 3 Dec
 
@@ -39,23 +39,26 @@ Register (read only)
   OK  ap: 14 reports, 0 hidden, newest 2026-11-14
   OK  ts: 1 reports, 0 hidden, newest 2026-10-26
 Data freshness
-  OK  finance data updated 2026-10-26 (46 days ago)
+  OK  finance data updated 2026-10-26 (47 days ago)
 LIVE_BAD 0
 ```
 
 ## 4. Live news check (real Google News through the register)
 ```
-OK   ap te "మాజీ సీఎం గ్రామాల్లో పర్యటించారు" @ East Godavari: 1 naming the district
+OK   ap te "మాజీ సీఎం గ్రామాల్లో పర్యటించారు" @ East Godavari: 2 naming the district
       - నేడు తూర్పు గోదావరి జిల్లాలో వైఎస్ జగన్‌ పర్యటన
-OK   ap en "Drinking water shortage in villages" @ Guntur: 1 naming the district
+      - Gopalapuram: ఆగస్టు 5న వైఎస్సార్‌సీపీ అధినేత వైఎస్ జగన్ మోహన్ రెడ్డి పర్యటన
+OK   ap en "Drinking water shortage in villages" @ Guntur: 2 naming the district
       - Guntur civic body launches ₹2.7 crore summer action plan to ensure drinking water supply
-OK   ap en "Road accident on highway" @ Krishna: 6 naming the district
-      - 17 Injured in Road Accident Near Pendur in NTR Krishna District
+      - National Watershed Conference begins in Guntur with call to strengthen rainwater harvesting
+OK   ap en "Road accident on highway" @ Krishna: 5 naming the district
       - Four killed in road accident in Vuyyuru
-      - Four Killed in Road Accident in Krishna District
+      - Lorry driver killed in blaze after road crash in Krishna district
       - Four dead in separate road accidents in NTR, Krishna districts in Andhra Pradesh
-OK   ts en "Doctors absent at government hospital" @ Hyderabad: 1 naming the district
+      - Tipper truck plunges into Krishna River after crashing into car on Karnataka bridge; driver missing
+OK   ts en "Doctors absent at government hospital" @ Hyderabad: 2 naming the district
       - Doctor shortage, poor emergency care crippling Hyderabad government hospitals, says HRF
+      - On Doctors’ Day, Hyderabad’s medicos speak of fatigue, neglect
 OK   ts te "రైతుల ఆందోళన" @ Khammam: 4 naming the district
       - Khammam cotton loss: ఖమ్మం జిల్లాలో నిండా మునుగుతున్న పత్తి రైతులు
       - Khammam: ఎఫ్ఏక్యూ ప్రమాణాలతో మద్దతు ధరకు తప్పనిసరిగా ధాన్యం కొనుగోలు!
