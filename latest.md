@@ -1,4 +1,4 @@
-# Mana Hakku daily quality check, 2026-12-13
+# Mana Hakku daily quality check, 2026-12-14
 
 Build: b027ab5 Extend women's safety ideas drive to 2 Dec; any-problem ideas from 3 Dec
 
@@ -39,7 +39,7 @@ Register (read only)
   OK  ap: 14 reports, 0 hidden, newest 2026-11-14
   OK  ts: 1 reports, 0 hidden, newest 2026-10-26
 Data freshness
-  OK  finance data updated 2026-10-26 (48 days ago)
+  OK  finance data updated 2026-10-26 (49 days ago)
 LIVE_BAD 0
 ```
 
@@ -51,17 +51,19 @@ OK   ap te "మాజీ సీఎం గ్రామాల్లో పర్�
 OK   ap en "Drinking water shortage in villages" @ Guntur: 2 naming the district
       - Guntur civic body launches ₹2.7 crore summer action plan to ensure drinking water supply
       - National Watershed Conference begins in Guntur with call to strengthen rainwater harvesting
-OK   ap en "Road accident on highway" @ Krishna: 8 naming the district
-      - 17 Injured in Road Accident Near Pendur in NTR Krishna District
+OK   ap en "Road accident on highway" @ Krishna: 7 naming the district
       - Four killed in road accident in Vuyyuru
       - Four Killed in Road Accident in Krishna District
       - Lorry driver killed in blaze after road crash in Krishna district
-OK   ts en "Doctors absent at government hospital" @ Hyderabad: 1 naming the district
+      - Four dead in separate road accidents in NTR, Krishna districts in Andhra Pradesh
+OK   ts en "Doctors absent at government hospital" @ Hyderabad: 2 naming the district
       - Doctor shortage, poor emergency care crippling Hyderabad government hospitals, says HRF
-OK   ts te "రైతుల ఆందోళన" @ Khammam: 3 naming the district
-      - తెలంగాణకే మోడల్​గా ఖమ్మం మిర్చి మార్కెట్ - అధునాతన హంగులతో నిర్మాణం
+      - Telangana: Hyderabad medical colleges have 71% more doctors than required, Asifabad faces 73% vacancies
+OK   ts te "రైతుల ఆందోళన" @ Khammam: 4 naming the district
       - Khammam cotton loss: ఖమ్మం జిల్లాలో నిండా మునుగుతున్న పత్తి రైతులు
+      - వీపుకు వాటర్‌ క్యాన్, ముఖానికి మాస్క్, మెడలో ఓ బోర్డు కట్టుకుని బైక్‌పై తెలంగాణలోని ఖమ్మం జిల్లా, వైరా నియోజకవ
       - తుఫాన్‌తో ఖమ్మం అతలాకుతలం.. గల్లంతైన రెస్క్యూ సిబ్బందిలో 10 మంది సేఫ్.. మరొకరి కోసం గాలింపు
+      - ఖమ్మం జిల్లాపై ‘అర్నబ్‌’ తుపాను ప్రభావం.. జిల్లా వ్యాప్తంగా మోస్తరు వర్షం
 OK   ts en "Floods damage crops" @ Warangal: 7 naming the district
       - Floods Ravage Lowlands as Uplands Face Water Scarcity in Undivided Warangal
       - Warangal, Hanamkonda Steps Up Relief Works After Floods
