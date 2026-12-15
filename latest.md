@@ -1,4 +1,4 @@
-# Mana Hakku daily quality check, 2026-12-14
+# Mana Hakku daily quality check, 2026-12-15
 
 Build: b027ab5 Extend women's safety ideas drive to 2 Dec; any-problem ideas from 3 Dec
 
@@ -39,15 +39,13 @@ Register (read only)
   OK  ap: 14 reports, 0 hidden, newest 2026-11-14
   OK  ts: 1 reports, 0 hidden, newest 2026-10-26
 Data freshness
-  OK  finance data updated 2026-10-26 (49 days ago)
+  OK  finance data updated 2026-10-26 (50 days ago)
 LIVE_BAD 0
 ```
 
 ## 4. Live news check (real Google News through the register)
 ```
-OK   ap te "మాజీ సీఎం గ్రామాల్లో పర్యటించారు" @ East Godavari: 2 naming the district
-      - నేడు తూర్పు గోదావరి జిల్లాలో వైఎస్ జగన్‌ పర్యటన
-      - Gopalapuram: ఆగస్టు 5న వైఎస్సార్‌సీపీ అధినేత వైఎస్ జగన్ మోహన్ రెడ్డి పర్యటన
+NONE ap te "మాజీ సీఎం గ్రామాల్లో పర్యటించారు" @ East Godavari: 0 naming the district, 2 wider
 OK   ap en "Drinking water shortage in villages" @ Guntur: 2 naming the district
       - Guntur civic body launches ₹2.7 crore summer action plan to ensure drinking water supply
       - National Watershed Conference begins in Guntur with call to strengthen rainwater harvesting
@@ -60,14 +58,14 @@ OK   ts en "Doctors absent at government hospital" @ Hyderabad: 2 naming the dis
       - Doctor shortage, poor emergency care crippling Hyderabad government hospitals, says HRF
       - Telangana: Hyderabad medical colleges have 71% more doctors than required, Asifabad faces 73% vacancies
 OK   ts te "రైతుల ఆందోళన" @ Khammam: 4 naming the district
+      - తెలంగాణకే మోడల్​గా ఖమ్మం మిర్చి మార్కెట్ - అధునాతన హంగులతో నిర్మాణం
       - Khammam cotton loss: ఖమ్మం జిల్లాలో నిండా మునుగుతున్న పత్తి రైతులు
-      - వీపుకు వాటర్‌ క్యాన్, ముఖానికి మాస్క్, మెడలో ఓ బోర్డు కట్టుకుని బైక్‌పై తెలంగాణలోని ఖమ్మం జిల్లా, వైరా నియోజకవ
+      - Khammam: ఎఫ్ఏక్యూ ప్రమాణాలతో మద్దతు ధరకు తప్పనిసరిగా ధాన్యం కొనుగోలు!
       - తుఫాన్‌తో ఖమ్మం అతలాకుతలం.. గల్లంతైన రెస్క్యూ సిబ్బందిలో 10 మంది సేఫ్.. మరొకరి కోసం గాలింపు
-      - ఖమ్మం జిల్లాపై ‘అర్నబ్‌’ తుపాను ప్రభావం.. జిల్లా వ్యాప్తంగా మోస్తరు వర్షం
 OK   ts en "Floods damage crops" @ Warangal: 7 naming the district
       - Floods Ravage Lowlands as Uplands Face Water Scarcity in Undivided Warangal
       - Warangal, Hanamkonda Steps Up Relief Works After Floods
       - Warangal, Khammam, Nalgonda worst hit as Cyclone Montha leaves trail of ruin; Six lives lost
       - Cyclone Montha hits Warangal, Hanamkonda hard, colonies inundated
-NEWS_NONE 0
+NEWS_NONE 1
 ```
