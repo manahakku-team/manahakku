@@ -1,67 +1,199 @@
 {
- "updated": "2026-12-14T05:42",
+ "updated": "2026-12-15T01:59",
  "last7days_trusted": {
-  "ts": {
+  "ap": {
    "(state-wide / unknown)": {
-    "health": 41,
-    "education": 63,
-    "other": 273,
-    "agri": 42,
-    "water": 15,
-    "roads": 13,
+    "power": 16,
+    "other": 439,
+    "agri": 75,
+    "health": 43,
+    "education": 45,
+    "roads": 29,
+    "child": 5,
+    "water": 28,
+    "nutrition": 13,
+    "sanitation": 9,
+    "housing": 8,
+    "social": 5,
+    "livelihood": 8,
+    "elderly": 7,
+    "certs": 2,
+    "women": 16,
+    "disaster": 4
+   },
+   "Prakasam": {
+    "water": 1,
+    "other": 1,
+    "education": 3
+   },
+   "Krishna": {
+    "water": 6,
+    "other": 1
+   },
+   "Tirupati": {
+    "education": 1,
+    "other": 4,
+    "health": 1
+   },
+   "Kakinada": {
+    "other": 2
+   },
+   "Sri Sathya Sai": {
+    "water": 1,
+    "roads": 1,
+    "other": 1
+   },
+   "Visakhapatnam": {
+    "other": 8,
+    "water": 2,
+    "health": 1,
+    "power": 1
+   },
+   "Annamayya": {
+    "water": 1,
+    "other": 1
+   },
+   "Guntur": {
+    "health": 1,
+    "agri": 1,
+    "roads": 2,
+    "other": 1
+   },
+   "NTR": {
+    "other": 8,
+    "roads": 1,
+    "elderly": 1,
+    "sanitation": 1,
+    "education": 1
+   },
+   "Alluri Sitharama Raju": {
+    "roads": 1,
+    "other": 1
+   },
+   "Bapatla": {
+    "agri": 1,
+    "other": 1
+   },
+   "Chittoor": {
+    "other": 4,
+    "power": 2,
+    "livelihood": 1
+   },
+   "Eluru": {
+    "other": 1
+   },
+   "Sri Potti Sriramulu Nellore": {
+    "sanitation": 1,
+    "education": 1,
+    "other": 1,
+    "agri": 1
+   },
+   "Palnadu": {
+    "water": 2,
+    "other": 2,
+    "agri": 1
+   },
+   "Anakapalli": {
+    "roads": 4
+   },
+   "Nandyal": {
+    "roads": 2,
+    "education": 1,
+    "water": 1
+   },
+   "Ananthapuramu": {
+    "other": 2
+   },
+   "YSR Kadapa": {
+    "education": 1
+   },
+   "Polavaram": {
+    "water": 2
+   },
+   "Vizianagaram": {
+    "other": 1
+   },
+   "Kurnool": {
+    "other": 1
+   },
+   "Dr. B. R. Ambedkar Konaseema": {
+    "other": 1
+   }
+  },
+  "ts": {
+   "Warangal": {
+    "health": 4,
+    "housing": 1,
+    "water": 1,
+    "other": 1,
+    "education": 1
+   },
+   "(state-wide / unknown)": {
+    "health": 35,
+    "other": 215,
+    "education": 59,
     "nutrition": 4,
-    "housing": 5,
-    "power": 9,
-    "social": 2,
-    "women": 6,
-    "disaster": 2,
-    "sanitation": 5,
-    "livelihood": 9,
-    "elderly": 10,
+    "agri": 41,
     "certs": 3,
+    "livelihood": 7,
+    "sanitation": 6,
+    "power": 9,
+    "social": 3,
+    "water": 16,
+    "roads": 12,
+    "housing": 3,
+    "women": 5,
+    "disaster": 1,
+    "elderly": 7,
     "iddocs": 1
    },
-   "Hyderabad": {
-    "other": 34,
+   "Karimnagar": {
+    "agri": 1,
     "women": 1,
-    "education": 5,
-    "health": 3,
     "water": 1,
+    "other": 3,
+    "health": 1
+   },
+   "Hyderabad": {
+    "water": 2,
+    "women": 3,
+    "other": 25,
+    "education": 5,
+    "health": 2,
     "roads": 1
+   },
+   "Bhadradri Kothagudem": {
+    "other": 2
+   },
+   "Medak": {
+    "water": 1,
+    "education": 1
+   },
+   "Narayanpet": {
+    "education": 1,
+    "water": 3
+   },
+   "Yadadri Bhuvanagiri": {
+    "other": 2
    },
    "Mahabubabad": {
     "sanitation": 1,
-    "other": 2,
+    "other": 1,
     "health": 2
    },
    "Khammam": {
     "other": 1,
-    "agri": 2,
+    "agri": 1,
     "power": 1
    },
-   "Warangal": {
-    "housing": 1,
-    "water": 1,
-    "other": 1,
-    "education": 1,
-    "health": 3
+   "Ranga Reddy": {
+    "sanitation": 1,
+    "water": 1
    },
    "Siddipet": {
     "roads": 1,
     "other": 2,
     "agri": 1
-   },
-   "Karimnagar": {
-    "women": 1,
-    "water": 1,
-    "other": 2,
-    "health": 1
-   },
-   "Bhadradri Kothagudem": {
-    "other": 1
-   },
-   "Ranga Reddy": {
-    "water": 1
    },
    "Sangareddy": {
     "other": 2,
@@ -74,12 +206,11 @@
     "water": 2
    },
    "Kamareddy": {
-    "other": 1,
-    "health": 1
+    "other": 1
    },
    "Jagtial": {
     "other": 6,
-    "health": 4,
+    "health": 3,
     "water": 1
    },
    "Kumuram Bheem Asifabad": {
@@ -91,150 +222,17 @@
     "women": 1,
     "other": 1
    },
-   "Narayanpet": {
-    "water": 3
-   },
    "Medchal–Malkajgiri": {
     "education": 1
    },
    "Nizamabad": {
     "other": 2
    },
-   "Yadadri Bhuvanagiri": {
-    "other": 1
-   },
    "Adilabad": {
     "other": 1
    },
    "Suryapet": {
     "agri": 1
-   },
-   "Medak": {
-    "education": 1
-   },
-   "Hanumakonda": {
-    "other": 1
-   }
-  },
-  "ap": {
-   "(state-wide / unknown)": {
-    "water": 38,
-    "other": 425,
-    "livelihood": 7,
-    "health": 37,
-    "roads": 25,
-    "social": 4,
-    "education": 44,
-    "agri": 79,
-    "housing": 7,
-    "sanitation": 9,
-    "elderly": 8,
-    "nutrition": 13,
-    "power": 13,
-    "child": 3,
-    "certs": 2,
-    "women": 23,
-    "disaster": 4
-   },
-   "Bapatla": {
-    "agri": 1,
-    "other": 1
-   },
-   "Chittoor": {
-    "other": 3,
-    "power": 2
-   },
-   "Prakasam": {
-    "other": 4,
-    "education": 3
-   },
-   "Krishna": {
-    "water": 6,
-    "other": 1
-   },
-   "Annamayya": {
-    "other": 1
-   },
-   "Eluru": {
-    "other": 1
-   },
-   "Visakhapatnam": {
-    "other": 6,
-    "water": 2,
-    "health": 1,
-    "power": 1,
-    "education": 1
-   },
-   "Kakinada": {
-    "other": 1
-   },
-   "Sri Potti Sriramulu Nellore": {
-    "sanitation": 1,
-    "education": 1,
-    "other": 1,
-    "agri": 1
-   },
-   "Guntur": {
-    "agri": 1,
-    "roads": 2,
-    "other": 1
-   },
-   "Palnadu": {
-    "water": 2,
-    "other": 4,
-    "agri": 1,
-    "power": 2
-   },
-   "Anakapalli": {
-    "roads": 4
-   },
-   "NTR": {
-    "roads": 1,
-    "other": 6,
-    "elderly": 1,
-    "sanitation": 1,
-    "education": 2
-   },
-   "Nandyal": {
-    "roads": 2,
-    "education": 1,
-    "water": 1
-   },
-   "Tirupati": {
-    "other": 7,
-    "health": 1
-   },
-   "Sri Sathya Sai": {
-    "other": 1,
-    "education": 1
-   },
-   "Alluri Sitharama Raju": {
-    "other": 1
-   },
-   "Ananthapuramu": {
-    "other": 2
-   },
-   "YSR Kadapa": {
-    "education": 1
-   },
-   "Polavaram": {
-    "water": 2
-   },
-   "Vizianagaram": {
-    "other": 2
-   },
-   "Kurnool": {
-    "other": 1,
-    "water": 1
-   },
-   "Dr. B. R. Ambedkar Konaseema": {
-    "other": 1
-   },
-   "Srikakulam": {
-    "women": 2
-   },
-   "East Godavari": {
-    "roads": 1
    }
   }
  }
