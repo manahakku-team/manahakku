@@ -47,3 +47,4 @@
 2026-12-15 screens=0 live=0 news_none=1
 2026-12-16 screens=0 live=0 news_none=1
 2026-12-17 screens=0 live=0 news_none=1
+2026-12-18 screens=0 live=0 news_none=1
