@@ -1,25 +1,57 @@
 {
- "updated": "2026-12-19T09:21",
+ "updated": "2026-12-19T15:03",
  "last7days_trusted": {
   "ts": {
+   "Bhadradri Kothagudem": {
+    "other": 4,
+    "social": 1
+   },
    "(state-wide / unknown)": {
-    "nutrition": 5,
-    "health": 26,
-    "housing": 8,
-    "roads": 18,
+    "other": 238,
     "education": 70,
-    "other": 233,
-    "water": 23,
-    "disaster": 1,
     "agri": 40,
+    "health": 27,
+    "sanitation": 4,
+    "nutrition": 5,
+    "housing": 8,
+    "roads": 17,
+    "water": 22,
+    "disaster": 1,
+    "livelihood": 2,
     "elderly": 7,
-    "women": 3,
+    "women": 2,
     "child": 3,
-    "sanitation": 3,
-    "social": 7,
+    "social": 6,
     "power": 12,
-    "certs": 3,
-    "livelihood": 1
+    "certs": 3
+   },
+   "Siddipet": {
+    "other": 2,
+    "roads": 1
+   },
+   "Hyderabad": {
+    "other": 11,
+    "water": 5,
+    "housing": 1,
+    "health": 2,
+    "power": 2,
+    "roads": 2,
+    "women": 4,
+    "education": 1
+   },
+   "Warangal": {
+    "health": 4,
+    "other": 2,
+    "water": 1,
+    "housing": 1
+   },
+   "Nagarkurnool": {
+    "other": 1
+   },
+   "Sangareddy": {
+    "other": 3,
+    "education": 3,
+    "health": 3
    },
    "Khammam": {
     "other": 3,
@@ -29,23 +61,18 @@
    "Wanaparthy": {
     "other": 1
    },
-   "Hyderabad": {
-    "water": 5,
-    "other": 10,
-    "housing": 1,
-    "health": 2,
-    "power": 2,
-    "roads": 2,
-    "women": 4,
-    "education": 1
-   },
-   "Kumuram Bheem Asifabad": {
+   "Nalgonda": {
     "other": 1,
+    "housing": 1,
     "health": 1
    },
    "Kamareddy": {
-    "other": 1,
+    "other": 2,
     "education": 2,
+    "health": 1
+   },
+   "Kumuram Bheem Asifabad": {
+    "other": 1,
     "health": 1
    },
    "Vikarabad": {
@@ -65,10 +92,6 @@
    "Peddapalli": {
     "other": 1
    },
-   "Siddipet": {
-    "other": 1,
-    "roads": 1
-   },
    "Jagtial": {
     "other": 4,
     "housing": 1
@@ -77,23 +100,8 @@
     "education": 1,
     "other": 1
    },
-   "Sangareddy": {
-    "other": 1,
-    "education": 3,
-    "health": 3
-   },
    "Hanumakonda": {
     "other": 1
-   },
-   "Nalgonda": {
-    "housing": 1,
-    "health": 1
-   },
-   "Warangal": {
-    "other": 1,
-    "health": 3,
-    "water": 1,
-    "housing": 1
    },
    "Medak": {
     "other": 1,
@@ -103,10 +111,6 @@
    },
    "Narayanpet": {
     "education": 4
-   },
-   "Bhadradri Kothagudem": {
-    "social": 1,
-    "other": 3
    },
    "Mahabubabad": {
     "education": 2,
@@ -133,27 +137,44 @@
   },
   "ap": {
    "(state-wide / unknown)": {
-    "roads": 41,
+    "other": 465,
+    "roads": 40,
     "water": 33,
-    "other": 460,
     "housing": 13,
-    "power": 26,
-    "agri": 64,
-    "health": 47,
+    "power": 25,
+    "agri": 65,
+    "health": 46,
     "elderly": 8,
-    "education": 74,
+    "education": 75,
     "social": 10,
-    "sanitation": 17,
+    "sanitation": 18,
     "livelihood": 10,
-    "women": 14,
-    "nutrition": 12,
+    "women": 13,
+    "nutrition": 13,
     "iddocs": 1,
     "child": 3,
     "certs": 1
    },
+   "Chittoor": {
+    "education": 1,
+    "agri": 1,
+    "other": 2,
+    "power": 2,
+    "livelihood": 1
+   },
+   "YSR Kadapa": {
+    "other": 1,
+    "agri": 1
+   },
+   "Palnadu": {
+    "education": 1,
+    "other": 3,
+    "water": 2,
+    "health": 1
+   },
    "NTR": {
     "elderly": 1,
-    "other": 6,
+    "other": 5,
     "power": 1,
     "roads": 1
    },
@@ -164,7 +185,7 @@
    },
    "Krishna": {
     "other": 4,
-    "water": 7,
+    "water": 6,
     "education": 1
    },
    "West Godavari": {
@@ -174,7 +195,7 @@
    "Nandyal": {
     "health": 1,
     "education": 1,
-    "roads": 3,
+    "roads": 1,
     "other": 1
    },
    "Polavaram": {
@@ -183,7 +204,7 @@
     "education": 1
    },
    "Tirupati": {
-    "other": 3,
+    "other": 2,
     "education": 2
    },
    "Kurnool": {
@@ -194,7 +215,7 @@
     "education": 2
    },
    "Visakhapatnam": {
-    "other": 19,
+    "other": 20,
     "health": 1,
     "water": 1
    },
@@ -207,11 +228,6 @@
    "Vizianagaram": {
     "other": 1,
     "education": 1
-   },
-   "Palnadu": {
-    "other": 3,
-    "water": 2,
-    "health": 1
    },
    "Eluru": {
     "women": 2,
@@ -228,19 +244,11 @@
    "Srikakulam": {
     "other": 1
    },
-   "Chittoor": {
-    "other": 3,
-    "power": 2,
-    "livelihood": 1
-   },
    "Kakinada": {
     "other": 3
    },
    "Markapuram": {
     "water": 1
-   },
-   "YSR Kadapa": {
-    "agri": 1
    },
    "Sri Sathya Sai": {
     "water": 1,
@@ -248,8 +256,7 @@
    },
    "Guntur": {
     "health": 1,
-    "agri": 1,
-    "roads": 1
+    "agri": 1
    },
    "Alluri Sitharama Raju": {
     "roads": 1
