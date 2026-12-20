@@ -1,4 +1,4 @@
-# Mana Hakku daily quality check, 2026-12-19
+# Mana Hakku daily quality check, 2026-12-20
 
 Build: b027ab5 Extend women's safety ideas drive to 2 Dec; any-problem ideas from 3 Dec
 
@@ -39,17 +39,17 @@ Register (read only)
   OK  ap: 14 reports, 0 hidden, newest 2026-11-14
   OK  ts: 1 reports, 0 hidden, newest 2026-10-26
 Data freshness
-  OK  finance data updated 2026-10-26 (54 days ago)
+  OK  finance data updated 2026-10-26 (55 days ago)
 LIVE_BAD 0
 ```
 
 ## 4. Live news check (real Google News through the register)
 ```
-NONE ap te "మాజీ సీఎం గ్రామాల్లో పర్యటించారు" @ East Godavari: 0 naming the district, 2 wider
+NONE ap te "మాజీ సీఎం గ్రామాల్లో పర్యటించారు" @ East Godavari: 0 naming the district, 1 wider
 OK   ap en "Drinking water shortage in villages" @ Guntur: 2 naming the district
       - Guntur civic body launches ₹2.7 crore summer action plan to ensure drinking water supply
       - National Watershed Conference begins in Guntur with call to strengthen rainwater harvesting
-OK   ap en "Road accident on highway" @ Krishna: 7 naming the district
+OK   ap en "Road accident on highway" @ Krishna: 8 naming the district
       - Four killed in road accident in Vuyyuru
       - Four dead in separate road accidents in NTR, Krishna districts in Andhra Pradesh
       - Speeding car crashes into Krishna water pipeline near Nagole metro station, driver killed
@@ -59,7 +59,7 @@ OK   ts en "Doctors absent at government hospital" @ Hyderabad: 1 naming the dis
 OK   ts te "రైతుల ఆందోళన" @ Khammam: 3 naming the district
       - తెలంగాణకే మోడల్​గా ఖమ్మం మిర్చి మార్కెట్ - అధునాతన హంగులతో నిర్మాణం
       - Khammam cotton loss: ఖమ్మం జిల్లాలో నిండా మునుగుతున్న పత్తి రైతులు
-      - Khammam: ఎఫ్ఏక్యూ ప్రమాణాలతో మద్దతు ధరకు తప్పనిసరిగా ధాన్యం కొనుగోలు!
+      - Khammam: ప్రభుత్వ నిర్లక్ష్యంతోనే రైతుల కష్టాలు – పువ్వాడ అజయ్ కుమార్
 OK   ts en "Floods damage crops" @ Warangal: 6 naming the district
       - Floods Ravage Lowlands as Uplands Face Water Scarcity in Undivided Warangal
       - Warangal, Hanamkonda Steps Up Relief Works After Floods
