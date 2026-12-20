@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-20T05:12",
+ "updated": "2026-12-20T12:29",
  "last7days_trusted": {
   "ap": {
    "(state-wide / unknown)": {
     "social": 13,
-    "water": 34,
-    "other": 484,
-    "education": 81,
-    "agri": 62,
+    "water": 33,
+    "other": 480,
+    "education": 75,
+    "agri": 60,
     "housing": 15,
-    "power": 28,
+    "power": 27,
     "health": 46,
-    "nutrition": 13,
-    "roads": 40,
+    "nutrition": 12,
+    "roads": 38,
     "iddocs": 2,
     "elderly": 8,
     "sanitation": 18,
     "livelihood": 9,
     "women": 11,
-    "child": 3
+    "child": 2
    },
    "Krishna": {
     "other": 5,
@@ -96,7 +96,7 @@
     "other": 1
    },
    "Sri Potti Sriramulu Nellore": {
-    "other": 5,
+    "other": 4,
     "livelihood": 1,
     "sanitation": 1,
     "education": 1
@@ -132,23 +132,20 @@
    },
    "Bapatla": {
     "agri": 1
-   },
-   "Anakapalli": {
-    "roads": 1
    }
   },
   "ts": {
    "(state-wide / unknown)": {
-    "other": 243,
-    "education": 71,
+    "other": 239,
+    "education": 69,
     "roads": 18,
-    "health": 23,
-    "agri": 40,
-    "nutrition": 6,
-    "women": 3,
+    "health": 21,
+    "agri": 38,
+    "nutrition": 5,
+    "women": 2,
     "sanitation": 4,
-    "housing": 8,
-    "water": 21,
+    "housing": 7,
+    "water": 20,
     "disaster": 1,
     "livelihood": 2,
     "elderly": 7,
@@ -164,9 +161,7 @@
    },
    "Warangal": {
     "other": 3,
-    "health": 4,
-    "water": 1,
-    "housing": 1
+    "health": 4
    },
    "Mancherial": {
     "other": 2
@@ -200,7 +195,7 @@
     "health": 2,
     "power": 2,
     "roads": 2,
-    "women": 3,
+    "women": 2,
     "education": 1
    },
    "Nagarkurnool": {
