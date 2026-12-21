@@ -1,73 +1,114 @@
 {
- "updated": "2026-12-21T10:45",
+ "updated": "2026-12-21T21:07",
  "last7days_trusted": {
   "ts": {
-   "Warangal": {
-    "education": 1,
-    "other": 3,
-    "health": 4
-   },
    "(state-wide / unknown)": {
-    "elderly": 8,
-    "health": 23,
-    "other": 261,
-    "roads": 17,
-    "education": 70,
-    "agri": 42,
-    "women": 4,
-    "water": 20,
-    "livelihood": 3,
-    "nutrition": 5,
+    "health": 26,
+    "other": 271,
+    "water": 24,
+    "housing": 8,
     "sanitation": 4,
-    "housing": 7,
-    "disaster": 1,
-    "child": 3,
+    "elderly": 8,
+    "disaster": 2,
+    "women": 5,
     "social": 6,
-    "power": 9,
-    "certs": 3
+    "roads": 17,
+    "livelihood": 3,
+    "education": 66,
+    "agri": 34,
+    "nutrition": 4,
+    "child": 3,
+    "power": 8,
+    "certs": 2
+   },
+   "Nizamabad": {
+    "other": 2,
+    "health": 1
+   },
+   "Wanaparthy": {
+    "other": 2,
+    "education": 1
+   },
+   "Sangareddy": {
+    "education": 4,
+    "other": 3,
+    "health": 3
+   },
+   "Warangal": {
+    "other": 5,
+    "education": 1,
+    "health": 5
+   },
+   "Mancherial": {
+    "other": 5
+   },
+   "Yadadri Bhuvanagiri": {
+    "other": 3,
+    "education": 1
    },
    "Hyderabad": {
-    "other": 10,
-    "water": 6,
+    "other": 11,
+    "water": 5,
     "housing": 1,
     "health": 2,
     "power": 2,
     "roads": 1
    },
+   "Medak": {
+    "roads": 1,
+    "other": 1,
+    "health": 1,
+    "education": 1
+   },
+   "Adilabad": {
+    "other": 1,
+    "water": 1
+   },
    "Khammam": {
-    "other": 3,
+    "other": 6,
     "education": 4
    },
-   "Wanaparthy": {
-    "education": 1,
-    "other": 1
+   "Hanumakonda": {
+    "other": 4
+   },
+   "Karimnagar": {
+    "other": 2,
+    "health": 2
+   },
+   "Jangaon": {
+    "other": 8
+   },
+   "Vikarabad": {
+    "other": 3
+   },
+   "Nirmal": {
+    "other": 1,
+    "education": 1
    },
    "Suryapet": {
     "education": 1,
     "other": 1
    },
-   "Hanumakonda": {
-    "other": 2
+   "Jagtial": {
+    "other": 5,
+    "education": 1,
+    "housing": 1
+   },
+   "Kamareddy": {
+    "other": 4,
+    "education": 2,
+    "health": 1
    },
    "Nagarkurnool": {
-    "other": 2
+    "other": 3
    },
    "Narayanpet": {
     "water": 1,
     "other": 1,
     "education": 3
    },
-   "Yadadri Bhuvanagiri": {
-    "other": 1,
-    "education": 1
-   },
-   "Mancherial": {
-    "other": 3
-   },
-   "Karimnagar": {
-    "other": 1,
-    "health": 2,
-    "agri": 1
+   "Ranga Reddy": {
+    "other": 2
    },
    "Nalgonda": {
     "other": 3,
@@ -79,39 +120,18 @@
    },
    "Bhadradri Kothagudem": {
     "power": 1,
-    "other": 4,
+    "other": 3,
     "social": 1
    },
    "Peddapalli": {
     "other": 2
    },
-   "Kamareddy": {
-    "other": 3,
-    "education": 2,
-    "health": 1
-   },
-   "Jangaon": {
-    "other": 7
-   },
    "Siddipet": {
     "other": 2
-   },
-   "Sangareddy": {
-    "other": 3,
-    "education": 3,
-    "health": 3
-   },
-   "Jagtial": {
-    "education": 1,
-    "other": 4,
-    "housing": 1
    },
    "Kumuram Bheem Asifabad": {
     "other": 1,
     "health": 1
-   },
-   "Vikarabad": {
-    "other": 1
    },
    "Jogulamba Gadwal": {
     "other": 2
@@ -120,45 +140,53 @@
     "other": 2,
     "education": 1
    },
-   "Ranga Reddy": {
-    "other": 1
-   },
-   "Medak": {
-    "other": 1,
-    "health": 1,
-    "education": 1
-   },
    "Mahabubabad": {
     "education": 2,
     "agri": 1,
     "other": 1
-   },
-   "Adilabad": {
-    "water": 1
-   },
-   "Nirmal": {
-    "education": 1
    }
   },
   "ap": {
    "(state-wide / unknown)": {
-    "housing": 13,
-    "women": 13,
-    "other": 510,
-    "agri": 69,
-    "health": 43,
-    "child": 4,
-    "social": 12,
-    "education": 81,
-    "livelihood": 11,
-    "water": 29,
+    "education": 84,
+    "other": 519,
+    "agri": 71,
+    "water": 28,
+    "elderly": 8,
+    "housing": 14,
     "roads": 33,
-    "disaster": 1,
     "power": 28,
-    "nutrition": 12,
+    "disaster": 2,
+    "women": 13,
+    "health": 35,
+    "child": 3,
+    "social": 12,
+    "livelihood": 11,
+    "nutrition": 11,
     "iddocs": 2,
-    "elderly": 7,
-    "sanitation": 17
+    "sanitation": 14
+   },
+   "Kurnool": {
+    "agri": 2,
+    "education": 4,
+    "other": 2,
+    "health": 1,
+    "sanitation": 1
+   },
+   "Srikakulam": {
+    "health": 1,
+    "other": 1
+   },
+   "Visakhapatnam": {
+    "health": 2,
+    "other": 10,
+    "water": 1
+   },
+   "Chittoor": {
+    "health": 1,
+    "education": 1,
+    "agri": 1,
+    "other": 1
    },
    "Krishna": {
     "roads": 5,
@@ -172,9 +200,13 @@
     "other": 1,
     "agri": 1
    },
+   "Vizianagaram": {
+    "other": 2,
+    "education": 1
+   },
    "NTR": {
     "water": 1,
-    "other": 4,
+    "other": 3,
     "education": 2,
     "sanitation": 1,
     "women": 1,
@@ -186,32 +218,18 @@
    },
    "Sri Sathya Sai": {
     "other": 1,
-    "health": 1,
-    "water": 1
+    "health": 1
    },
    "Guntur": {
-    "education": 1,
-    "health": 1
+    "education": 1
    },
    "Kakinada": {
-    "other": 4
-   },
-   "Visakhapatnam": {
-    "other": 16,
-    "water": 1,
-    "health": 1
-   },
-   "Kurnool": {
-    "education": 3,
-    "other": 2,
-    "health": 1,
-    "agri": 1,
-    "sanitation": 1
+    "other": 3
    },
    "Tirupati": {
     "other": 6,
     "child": 1,
-    "education": 2
+    "education": 1
    },
    "Polavaram": {
     "other": 2,
@@ -226,19 +244,13 @@
    },
    "Annamayya": {
     "other": 4,
-    "housing": 1,
-    "water": 1
+    "housing": 1
    },
    "Nandyal": {
     "other": 2,
     "health": 1,
     "education": 1,
     "roads": 1
-   },
-   "Chittoor": {
-    "education": 1,
-    "agri": 1,
-    "other": 1
    },
    "West Godavari": {
     "women": 1,
@@ -247,10 +259,6 @@
    "Sri Potti Sriramulu Nellore": {
     "other": 4,
     "livelihood": 1
-   },
-   "Vizianagaram": {
-    "other": 1,
-    "education": 1
    },
    "Eluru": {
     "women": 2
@@ -262,14 +270,8 @@
     "health": 1,
     "water": 1
    },
-   "Srikakulam": {
-    "other": 1
-   },
    "Markapuram": {
     "water": 1
-   },
-   "Alluri Sitharama Raju": {
-    "roads": 1
    }
   }
  }
