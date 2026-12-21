@@ -1,4 +1,4 @@
-# Mana Hakku daily quality check, 2026-12-20
+# Mana Hakku daily quality check, 2026-12-21
 
 Build: b027ab5 Extend women's safety ideas drive to 2 Dec; any-problem ideas from 3 Dec
 
@@ -39,15 +39,16 @@ Register (read only)
   OK  ap: 14 reports, 0 hidden, newest 2026-11-14
   OK  ts: 1 reports, 0 hidden, newest 2026-10-26
 Data freshness
-  OK  finance data updated 2026-10-26 (55 days ago)
+  OK  finance data updated 2026-10-26 (56 days ago)
 LIVE_BAD 0
 ```
 
 ## 4. Live news check (real Google News through the register)
 ```
 NONE ap te "మాజీ సీఎం గ్రామాల్లో పర్యటించారు" @ East Godavari: 0 naming the district, 1 wider
-OK   ap en "Drinking water shortage in villages" @ Guntur: 2 naming the district
+OK   ap en "Drinking water shortage in villages" @ Guntur: 3 naming the district
       - Guntur civic body launches ₹2.7 crore summer action plan to ensure drinking water supply
+      - Guntur Municipal Corporation faces acute manpower shortage with nearly 60% posts vacant
       - National Watershed Conference begins in Guntur with call to strengthen rainwater harvesting
 OK   ap en "Road accident on highway" @ Krishna: 8 naming the district
       - Four killed in road accident in Vuyyuru
