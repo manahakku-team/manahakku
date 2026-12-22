@@ -1,4 +1,4 @@
-# Mana Hakku daily quality check, 2026-12-21
+# Mana Hakku daily quality check, 2026-12-22
 
 Build: b027ab5 Extend women's safety ideas drive to 2 Dec; any-problem ideas from 3 Dec
 
@@ -39,7 +39,7 @@ Register (read only)
   OK  ap: 14 reports, 0 hidden, newest 2026-11-14
   OK  ts: 1 reports, 0 hidden, newest 2026-10-26
 Data freshness
-  OK  finance data updated 2026-10-26 (56 days ago)
+  OK  finance data updated 2026-10-26 (57 days ago)
 LIVE_BAD 0
 ```
 
@@ -51,12 +51,13 @@ OK   ap en "Drinking water shortage in villages" @ Guntur: 3 naming the district
       - Guntur Municipal Corporation faces acute manpower shortage with nearly 60% posts vacant
       - National Watershed Conference begins in Guntur with call to strengthen rainwater harvesting
 OK   ap en "Road accident on highway" @ Krishna: 8 naming the district
+      - 17 Injured in Road Accident Near Pendur in NTR Krishna District
       - Four killed in road accident in Vuyyuru
       - Four dead in separate road accidents in NTR, Krishna districts in Andhra Pradesh
       - Speeding car crashes into Krishna water pipeline near Nagole metro station, driver killed
-      - Overspeeding rider killed in CCTV-captured crash in Krishna district
-OK   ts en "Doctors absent at government hospital" @ Hyderabad: 1 naming the district
+OK   ts en "Doctors absent at government hospital" @ Hyderabad: 2 naming the district
       - Doctor shortage, poor emergency care crippling Hyderabad government hospitals, says HRF
+      - On Doctors’ Day, Hyderabad’s medicos speak of fatigue, neglect
 OK   ts te "రైతుల ఆందోళన" @ Khammam: 3 naming the district
       - తెలంగాణకే మోడల్​గా ఖమ్మం మిర్చి మార్కెట్ - అధునాతన హంగులతో నిర్మాణం
       - Khammam cotton loss: ఖమ్మం జిల్లాలో నిండా మునుగుతున్న పత్తి రైతులు
