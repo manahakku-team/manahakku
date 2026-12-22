@@ -1,157 +1,53 @@
 {
- "updated": "2026-12-22T02:42",
+ "updated": "2026-12-22T10:23",
  "last7days_trusted": {
-  "ap": {
-   "Krishna": {
-    "other": 7,
-    "roads": 5,
-    "water": 7,
-    "education": 2
-   },
-   "Kurnool": {
-    "other": 3,
-    "agri": 2,
-    "education": 4,
-    "health": 1,
-    "sanitation": 1
-   },
-   "(state-wide / unknown)": {
-    "agri": 67,
-    "other": 513,
-    "roads": 30,
-    "water": 26,
-    "education": 80,
-    "elderly": 8,
-    "housing": 16,
-    "power": 26,
-    "disaster": 2,
-    "women": 11,
-    "health": 34,
-    "child": 2,
-    "social": 12,
-    "livelihood": 11,
-    "nutrition": 11,
-    "iddocs": 2,
-    "sanitation": 14
-   },
-   "Srikakulam": {
-    "health": 1,
-    "other": 1
-   },
-   "Visakhapatnam": {
-    "health": 2,
-    "other": 10,
-    "water": 1
-   },
-   "Chittoor": {
-    "health": 1,
-    "education": 1,
-    "agri": 1,
-    "other": 1
-   },
-   "YSR Kadapa": {
-    "water": 1,
-    "health": 1,
-    "other": 1,
-    "agri": 1
-   },
-   "Vizianagaram": {
-    "other": 2,
-    "education": 1
-   },
-   "NTR": {
-    "water": 1,
-    "other": 3,
-    "education": 2,
-    "sanitation": 1,
-    "women": 1,
-    "elderly": 1,
-    "power": 1
-   },
-   "East Godavari": {
-    "other": 2
-   },
-   "Sri Sathya Sai": {
-    "other": 1,
-    "health": 1
-   },
-   "Guntur": {
-    "education": 1
-   },
-   "Kakinada": {
-    "other": 3
-   },
-   "Tirupati": {
-    "other": 6,
-    "child": 1,
-    "education": 1
-   },
-   "Polavaram": {
-    "other": 2,
-    "housing": 1,
-    "education": 1
-   },
-   "Palnadu": {
-    "other": 3,
-    "education": 1,
-    "water": 1,
-    "health": 1
-   },
-   "Annamayya": {
-    "other": 4,
-    "housing": 1
-   },
-   "Nandyal": {
-    "other": 2,
-    "health": 1,
-    "education": 1,
-    "roads": 1
-   },
-   "West Godavari": {
-    "women": 1,
-    "other": 1
-   },
-   "Sri Potti Sriramulu Nellore": {
-    "other": 4,
-    "livelihood": 1
-   },
-   "Eluru": {
-    "women": 2
-   },
-   "Parvathipuram Manyam": {
-    "agri": 1
-   },
-   "Prakasam": {
-    "health": 1
-   },
-   "Markapuram": {
-    "water": 1
-   }
-  },
   "ts": {
    "(state-wide / unknown)": {
-    "other": 277,
-    "agri": 34,
+    "power": 9,
+    "other": 281,
     "health": 27,
-    "water": 26,
+    "housing": 10,
+    "sanitation": 5,
+    "agri": 34,
+    "water": 23,
     "education": 66,
-    "social": 7,
-    "housing": 8,
-    "sanitation": 4,
-    "elderly": 8,
-    "disaster": 2,
+    "social": 6,
+    "elderly": 7,
+    "disaster": 3,
     "women": 5,
     "roads": 17,
     "livelihood": 3,
     "nutrition": 4,
     "child": 3,
-    "power": 8,
     "certs": 2
+   },
+   "Hyderabad": {
+    "other": 13,
+    "water": 6,
+    "housing": 1,
+    "health": 2,
+    "power": 1
+   },
+   "Adilabad": {
+    "elderly": 1,
+    "other": 1,
+    "water": 1
+   },
+   "Nalgonda": {
+    "child": 1,
+    "agri": 1,
+    "other": 3,
+    "housing": 1,
+    "health": 1
    },
    "Nizamabad": {
     "education": 1,
     "other": 2,
     "health": 1
+   },
+   "Karimnagar": {
+    "other": 3,
+    "health": 2
    },
    "Wanaparthy": {
     "other": 2,
@@ -174,23 +70,11 @@
     "other": 3,
     "education": 1
    },
-   "Hyderabad": {
-    "other": 11,
-    "water": 5,
-    "housing": 1,
-    "health": 2,
-    "power": 2,
-    "roads": 1
-   },
    "Medak": {
     "roads": 1,
     "other": 1,
     "health": 1,
     "education": 1
-   },
-   "Adilabad": {
-    "other": 1,
-    "water": 1
    },
    "Suryapet": {
     "education": 2,
@@ -198,17 +82,13 @@
    },
    "Khammam": {
     "other": 6,
-    "education": 4
+    "education": 3
    },
    "Hanumakonda": {
     "other": 4
    },
-   "Karimnagar": {
-    "other": 2,
-    "health": 2
-   },
    "Jangaon": {
-    "other": 8
+    "other": 7
    },
    "Vikarabad": {
     "other": 3
@@ -219,13 +99,11 @@
    },
    "Jagtial": {
     "other": 5,
-    "education": 1,
-    "housing": 1
+    "education": 1
    },
    "Kamareddy": {
     "other": 4,
-    "education": 2,
-    "health": 1
+    "education": 2
    },
    "Nagarkurnool": {
     "other": 3
@@ -233,19 +111,13 @@
    "Narayanpet": {
     "water": 1,
     "other": 1,
-    "education": 3
+    "education": 2
    },
    "Ranga Reddy": {
     "other": 3
    },
    "Medchal–Malkajgiri": {
-    "other": 3,
-    "education": 1
-   },
-   "Nalgonda": {
-    "other": 3,
-    "housing": 1,
-    "health": 1
+    "other": 2
    },
    "Mulugu": {
     "other": 1
@@ -272,6 +144,131 @@
     "education": 2,
     "agri": 1,
     "other": 1
+   }
+  },
+  "ap": {
+   "(state-wide / unknown)": {
+    "other": 516,
+    "health": 35,
+    "agri": 66,
+    "certs": 1,
+    "disaster": 3,
+    "roads": 29,
+    "water": 23,
+    "education": 77,
+    "elderly": 7,
+    "housing": 16,
+    "livelihood": 12,
+    "power": 24,
+    "women": 10,
+    "child": 2,
+    "social": 11,
+    "nutrition": 11,
+    "iddocs": 2,
+    "sanitation": 14
+   },
+   "Kurnool": {
+    "education": 5,
+    "other": 4,
+    "agri": 3,
+    "health": 1,
+    "sanitation": 1
+   },
+   "Kakinada": {
+    "other": 4
+   },
+   "Krishna": {
+    "other": 8,
+    "health": 1,
+    "roads": 5,
+    "water": 7,
+    "education": 2
+   },
+   "Srikakulam": {
+    "health": 1,
+    "other": 1
+   },
+   "Visakhapatnam": {
+    "health": 2,
+    "other": 9,
+    "water": 1
+   },
+   "Chittoor": {
+    "health": 2,
+    "education": 1,
+    "agri": 1,
+    "other": 1
+   },
+   "Palnadu": {
+    "other": 4,
+    "education": 1,
+    "water": 1,
+    "health": 1
+   },
+   "YSR Kadapa": {
+    "water": 1,
+    "health": 1,
+    "other": 1
+   },
+   "Vizianagaram": {
+    "other": 2,
+    "education": 1
+   },
+   "NTR": {
+    "water": 1,
+    "other": 3,
+    "education": 2,
+    "sanitation": 1,
+    "women": 1,
+    "elderly": 1,
+    "power": 1
+   },
+   "East Godavari": {
+    "other": 2
+   },
+   "Sri Sathya Sai": {
+    "other": 1,
+    "health": 1
+   },
+   "Guntur": {
+    "education": 1
+   },
+   "Tirupati": {
+    "other": 6,
+    "child": 1,
+    "education": 1
+   },
+   "Polavaram": {
+    "other": 2,
+    "housing": 1,
+    "education": 1
+   },
+   "Annamayya": {
+    "other": 4,
+    "housing": 1
+   },
+   "Nandyal": {
+    "other": 1,
+    "health": 1,
+    "education": 1,
+    "roads": 1
+   },
+   "West Godavari": {
+    "women": 1,
+    "other": 1
+   },
+   "Sri Potti Sriramulu Nellore": {
+    "other": 4,
+    "livelihood": 1
+   },
+   "Eluru": {
+    "women": 2
+   },
+   "Parvathipuram Manyam": {
+    "agri": 1
+   },
+   "Prakasam": {
+    "health": 1
    }
   }
  }
