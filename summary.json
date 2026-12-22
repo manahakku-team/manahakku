@@ -1,177 +1,38 @@
 {
- "updated": "2026-12-21T21:07",
+ "updated": "2026-12-22T02:42",
  "last7days_trusted": {
-  "ts": {
-   "(state-wide / unknown)": {
-    "health": 26,
-    "other": 271,
-    "water": 24,
-    "housing": 8,
-    "sanitation": 4,
-    "elderly": 8,
-    "disaster": 2,
-    "women": 5,
-    "social": 6,
-    "roads": 17,
-    "livelihood": 3,
-    "education": 66,
-    "agri": 34,
-    "nutrition": 4,
-    "child": 3,
-    "power": 8,
-    "certs": 2
-   },
-   "Nizamabad": {
-    "other": 2,
-    "health": 1
-   },
-   "Wanaparthy": {
-    "other": 2,
-    "education": 1
-   },
-   "Sangareddy": {
-    "education": 4,
-    "other": 3,
-    "health": 3
-   },
-   "Warangal": {
-    "other": 5,
-    "education": 1,
-    "health": 5
-   },
-   "Mancherial": {
-    "other": 5
-   },
-   "Yadadri Bhuvanagiri": {
-    "other": 3,
-    "education": 1
-   },
-   "Hyderabad": {
-    "other": 11,
-    "water": 5,
-    "housing": 1,
-    "health": 2,
-    "power": 2,
-    "roads": 1
-   },
-   "Medak": {
-    "roads": 1,
-    "other": 1,
-    "health": 1,
-    "education": 1
-   },
-   "Adilabad": {
-    "other": 1,
-    "water": 1
-   },
-   "Khammam": {
-    "other": 6,
-    "education": 4
-   },
-   "Hanumakonda": {
-    "other": 4
-   },
-   "Karimnagar": {
-    "other": 2,
-    "health": 2
-   },
-   "Jangaon": {
-    "other": 8
-   },
-   "Vikarabad": {
-    "other": 3
-   },
-   "Nirmal": {
-    "other": 1,
-    "education": 1
-   },
-   "Suryapet": {
-    "education": 1,
-    "other": 1
-   },
-   "Jagtial": {
-    "other": 5,
-    "education": 1,
-    "housing": 1
-   },
-   "Kamareddy": {
-    "other": 4,
-    "education": 2,
-    "health": 1
-   },
-   "Nagarkurnool": {
-    "other": 3
-   },
-   "Narayanpet": {
-    "water": 1,
-    "other": 1,
-    "education": 3
-   },
-   "Ranga Reddy": {
-    "other": 2
-   },
-   "Nalgonda": {
-    "other": 3,
-    "housing": 1,
-    "health": 1
-   },
-   "Mulugu": {
-    "other": 1
-   },
-   "Bhadradri Kothagudem": {
-    "power": 1,
-    "other": 3,
-    "social": 1
-   },
-   "Peddapalli": {
-    "other": 2
-   },
-   "Siddipet": {
-    "other": 2
-   },
-   "Kumuram Bheem Asifabad": {
-    "other": 1,
-    "health": 1
-   },
-   "Jogulamba Gadwal": {
-    "other": 2
-   },
-   "Medchal–Malkajgiri": {
-    "other": 2,
-    "education": 1
-   },
-   "Mahabubabad": {
-    "education": 2,
-    "agri": 1,
-    "other": 1
-   }
-  },
   "ap": {
+   "Krishna": {
+    "other": 7,
+    "roads": 5,
+    "water": 7,
+    "education": 2
+   },
+   "Kurnool": {
+    "other": 3,
+    "agri": 2,
+    "education": 4,
+    "health": 1,
+    "sanitation": 1
+   },
    "(state-wide / unknown)": {
-    "education": 84,
-    "other": 519,
-    "agri": 71,
-    "water": 28,
+    "agri": 67,
+    "other": 513,
+    "roads": 30,
+    "water": 26,
+    "education": 80,
     "elderly": 8,
-    "housing": 14,
-    "roads": 33,
-    "power": 28,
+    "housing": 16,
+    "power": 26,
     "disaster": 2,
-    "women": 13,
-    "health": 35,
-    "child": 3,
+    "women": 11,
+    "health": 34,
+    "child": 2,
     "social": 12,
     "livelihood": 11,
     "nutrition": 11,
     "iddocs": 2,
     "sanitation": 14
-   },
-   "Kurnool": {
-    "agri": 2,
-    "education": 4,
-    "other": 2,
-    "health": 1,
-    "sanitation": 1
    },
    "Srikakulam": {
     "health": 1,
@@ -187,12 +48,6 @@
     "education": 1,
     "agri": 1,
     "other": 1
-   },
-   "Krishna": {
-    "roads": 5,
-    "water": 8,
-    "other": 6,
-    "education": 2
    },
    "YSR Kadapa": {
     "water": 1,
@@ -267,11 +122,156 @@
     "agri": 1
    },
    "Prakasam": {
-    "health": 1,
-    "water": 1
+    "health": 1
    },
    "Markapuram": {
     "water": 1
+   }
+  },
+  "ts": {
+   "(state-wide / unknown)": {
+    "other": 277,
+    "agri": 34,
+    "health": 27,
+    "water": 26,
+    "education": 66,
+    "social": 7,
+    "housing": 8,
+    "sanitation": 4,
+    "elderly": 8,
+    "disaster": 2,
+    "women": 5,
+    "roads": 17,
+    "livelihood": 3,
+    "nutrition": 4,
+    "child": 3,
+    "power": 8,
+    "certs": 2
+   },
+   "Nizamabad": {
+    "education": 1,
+    "other": 2,
+    "health": 1
+   },
+   "Wanaparthy": {
+    "other": 2,
+    "education": 1
+   },
+   "Sangareddy": {
+    "education": 4,
+    "other": 3,
+    "health": 3
+   },
+   "Warangal": {
+    "other": 6,
+    "education": 1,
+    "health": 4
+   },
+   "Mancherial": {
+    "other": 5
+   },
+   "Yadadri Bhuvanagiri": {
+    "other": 3,
+    "education": 1
+   },
+   "Hyderabad": {
+    "other": 11,
+    "water": 5,
+    "housing": 1,
+    "health": 2,
+    "power": 2,
+    "roads": 1
+   },
+   "Medak": {
+    "roads": 1,
+    "other": 1,
+    "health": 1,
+    "education": 1
+   },
+   "Adilabad": {
+    "other": 1,
+    "water": 1
+   },
+   "Suryapet": {
+    "education": 2,
+    "other": 1
+   },
+   "Khammam": {
+    "other": 6,
+    "education": 4
+   },
+   "Hanumakonda": {
+    "other": 4
+   },
+   "Karimnagar": {
+    "other": 2,
+    "health": 2
+   },
+   "Jangaon": {
+    "other": 8
+   },
+   "Vikarabad": {
+    "other": 3
+   },
+   "Nirmal": {
+    "other": 1,
+    "education": 1
+   },
+   "Jagtial": {
+    "other": 5,
+    "education": 1,
+    "housing": 1
+   },
+   "Kamareddy": {
+    "other": 4,
+    "education": 2,
+    "health": 1
+   },
+   "Nagarkurnool": {
+    "other": 3
+   },
+   "Narayanpet": {
+    "water": 1,
+    "other": 1,
+    "education": 3
+   },
+   "Ranga Reddy": {
+    "other": 3
+   },
+   "Medchal–Malkajgiri": {
+    "other": 3,
+    "education": 1
+   },
+   "Nalgonda": {
+    "other": 3,
+    "housing": 1,
+    "health": 1
+   },
+   "Mulugu": {
+    "other": 1
+   },
+   "Bhadradri Kothagudem": {
+    "power": 1,
+    "other": 3,
+    "social": 1
+   },
+   "Peddapalli": {
+    "other": 2
+   },
+   "Siddipet": {
+    "other": 2
+   },
+   "Kumuram Bheem Asifabad": {
+    "other": 2,
+    "health": 1
+   },
+   "Jogulamba Gadwal": {
+    "other": 2
+   },
+   "Mahabubabad": {
+    "education": 2,
+    "agri": 1,
+    "other": 1
    }
   }
  }
