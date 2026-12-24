@@ -1,20 +1,21 @@
 {
- "updated": "2026-12-23T19:04",
+ "updated": "2026-12-24T01:31",
  "last7days_trusted": {
   "ts": {
    "(state-wide / unknown)": {
-    "education": 60,
-    "water": 22,
-    "other": 291,
     "agri": 32,
+    "other": 283,
+    "nutrition": 7,
+    "housing": 10,
+    "health": 29,
+    "education": 57,
+    "water": 22,
     "roads": 18,
-    "nutrition": 6,
+    "sanitation": 6,
+    "iddocs": 1,
     "elderly": 5,
     "livelihood": 4,
-    "sanitation": 5,
-    "health": 28,
-    "power": 5,
-    "housing": 9,
+    "power": 4,
     "social": 5,
     "disaster": 3,
     "women": 5,
@@ -27,7 +28,7 @@
    "Hyderabad": {
     "water": 12,
     "health": 4,
-    "other": 13,
+    "other": 12,
     "agri": 1,
     "housing": 1,
     "power": 1
@@ -45,8 +46,7 @@
    },
    "Sangareddy": {
     "other": 4,
-    "education": 2,
-    "health": 1
+    "education": 2
    },
    "Vikarabad": {
     "agri": 1,
@@ -145,21 +145,21 @@
   },
   "ap": {
    "(state-wide / unknown)": {
-    "other": 523,
-    "water": 24,
-    "agri": 76,
-    "education": 80,
+    "water": 25,
+    "sanitation": 9,
+    "agri": 77,
+    "other": 503,
     "health": 24,
-    "livelihood": 11,
-    "disaster": 9,
-    "social": 13,
-    "women": 9,
+    "disaster": 10,
     "housing": 19,
     "power": 17,
-    "sanitation": 8,
-    "nutrition": 10,
+    "education": 77,
+    "livelihood": 10,
+    "social": 12,
+    "women": 9,
+    "nutrition": 9,
     "roads": 28,
-    "elderly": 7,
+    "elderly": 5,
     "child": 5,
     "certs": 1,
     "iddocs": 1
@@ -175,8 +175,7 @@
    "Sri Potti Sriramulu Nellore": {
     "water": 1,
     "other": 5,
-    "roads": 1,
-    "livelihood": 1
+    "roads": 1
    },
    "Palnadu": {
     "water": 1,
@@ -187,11 +186,10 @@
    "Chittoor": {
     "agri": 2,
     "health": 2,
-    "education": 1,
-    "other": 1
+    "education": 1
    },
    "Polavaram": {
-    "other": 3,
+    "other": 2,
     "housing": 1
    },
    "Ananthapuramu": {
@@ -217,15 +215,13 @@
    "Srikakulam": {
     "education": 1,
     "roads": 1,
-    "health": 1,
-    "other": 1
+    "health": 1
    },
    "Kurnool": {
     "education": 3,
     "other": 4,
     "agri": 3,
-    "health": 1,
-    "sanitation": 1
+    "health": 1
    },
    "Kakinada": {
     "other": 3
@@ -254,15 +250,13 @@
     "education": 1
    },
    "Tirupati": {
-    "other": 6,
-    "child": 1,
-    "education": 1
+    "other": 5,
+    "child": 1
    },
    "Nandyal": {
     "other": 1,
     "health": 1,
-    "education": 1,
-    "roads": 1
+    "education": 1
    },
    "West Godavari": {
     "women": 1,
