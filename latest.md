@@ -1,4 +1,4 @@
-# Mana Hakku daily quality check, 2026-12-27
+# Mana Hakku daily quality check, 2026-12-28
 
 Build: b027ab5 Extend women's safety ideas drive to 2 Dec; any-problem ideas from 3 Dec
 
@@ -39,25 +39,21 @@ Register (read only)
   OK  ap: 14 reports, 0 hidden, newest 2026-11-14
   OK  ts: 1 reports, 0 hidden, newest 2026-10-26
 Data freshness
-  OK  finance data updated 2026-10-26 (62 days ago)
+  OK  finance data updated 2026-10-26 (63 days ago)
 LIVE_BAD 0
 ```
 
 ## 4. Live news check (real Google News through the register)
 ```
-OK   ap te "మాజీ సీఎం గ్రామాల్లో పర్యటించారు" @ East Godavari: 5 naming the district
-      - "east-godavari"
-      - Police begin inquiry into demolition of Anjaneya statue in East Godavari district
-      - East Godavari Artist Creates Miniature Sculptures On Chalk Pieces
-      - "east-godavari-district"
+NONE ap te "మాజీ సీఎం గ్రామాల్లో పర్యటించారు" @ East Godavari: 0 naming the district, 1 wider
 OK   ap en "Drinking water shortage in villages" @ Guntur: 2 naming the district
       - Guntur civic body launches ₹2.7 crore summer action plan to ensure drinking water supply
       - National Watershed Conference begins in Guntur with call to strengthen rainwater harvesting
-OK   ap en "Road accident on highway" @ Krishna: 7 naming the district
+OK   ap en "Road accident on highway" @ Krishna: 8 naming the district
       - Four killed in road accident in Vuyyuru
+      - Tipper driver arrested after drunk-driving accident kills four in Krishna district
       - Four dead in separate road accidents in NTR, Krishna districts in Andhra Pradesh
       - Speeding car crashes into Krishna water pipeline near Nagole metro station, driver killed
-      - Overspeeding rider killed in CCTV-captured crash in Krishna district
 OK   ts en "Doctors absent at government hospital" @ Hyderabad: 1 naming the district
       - Doctor shortage, poor emergency care crippling Hyderabad government hospitals, says HRF
 OK   ts te "రైతుల ఆందోళన" @ Khammam: 2 naming the district
@@ -68,5 +64,5 @@ OK   ts en "Floods damage crops" @ Warangal: 6 naming the district
       - Warangal, Hanamkonda Steps Up Relief Works After Floods
       - Warangal, Khammam, Nalgonda worst hit as Cyclone Montha leaves trail of ruin; Six lives lost
       - Cyclone Montha hits Warangal, Hanamkonda hard, colonies inundated
-NEWS_NONE 0
+NEWS_NONE 1
 ```
