@@ -1,25 +1,28 @@
 {
- "updated": "2026-12-29T17:21",
+ "updated": "2026-12-29T23:44",
  "last7days_trusted": {
   "ap": {
    "(state-wide / unknown)": {
-    "other": 583,
-    "education": 73,
-    "health": 48,
-    "nutrition": 20,
-    "housing": 11,
+    "power": 30,
+    "other": 586,
+    "health": 49,
+    "nutrition": 21,
+    "agri": 80,
+    "water": 34,
+    "education": 67,
+    "sanitation": 11,
+    "housing": 14,
+    "roads": 35,
     "livelihood": 21,
-    "power": 28,
-    "agri": 77,
-    "child": 6,
-    "water": 32,
-    "disaster": 16,
+    "child": 5,
+    "disaster": 15,
     "elderly": 5,
-    "roads": 36,
-    "sanitation": 8,
-    "social": 13,
+    "social": 11,
     "women": 5,
     "certs": 2
+   },
+   "Alluri Sitharama Raju": {
+    "other": 2
    },
    "Polavaram": {
     "other": 5
@@ -35,6 +38,11 @@
     "other": 4,
     "women": 1,
     "agri": 1
+   },
+   "Nandyal": {
+    "social": 1,
+    "water": 3,
+    "other": 1
    },
    "Chittoor": {
     "other": 3,
@@ -60,10 +68,6 @@
    "Tirupati": {
     "other": 8,
     "education": 2
-   },
-   "Nandyal": {
-    "water": 3,
-    "other": 1
    },
    "Ananthapuramu": {
     "education": 2
@@ -107,9 +111,6 @@
     "other": 1,
     "agri": 1
    },
-   "Alluri Sitharama Raju": {
-    "other": 1
-   },
    "Annamayya": {
     "education": 3,
     "roads": 2,
@@ -119,24 +120,23 @@
     "other": 1
    },
    "East Godavari": {
-    "housing": 1,
-    "roads": 1
+    "housing": 1
    }
   },
   "ts": {
    "(state-wide / unknown)": {
-    "other": 283,
-    "roads": 18,
-    "education": 36,
+    "roads": 20,
+    "other": 279,
+    "agri": 36,
+    "education": 34,
     "water": 24,
-    "health": 18,
-    "agri": 33,
+    "health": 16,
     "livelihood": 6,
     "power": 11,
-    "nutrition": 19,
+    "nutrition": 18,
     "women": 11,
+    "housing": 9,
     "sanitation": 11,
-    "housing": 8,
     "iddocs": 2,
     "disaster": 2,
     "elderly": 4,
