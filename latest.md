@@ -1,4 +1,4 @@
-# Mana Hakku daily quality check, 2026-12-30
+# Mana Hakku daily quality check, 2026-12-31
 
 Build: b027ab5 Extend women's safety ideas drive to 2 Dec; any-problem ideas from 3 Dec
 
@@ -39,7 +39,7 @@ Register (read only)
   OK  ap: 14 reports, 0 hidden, newest 2026-11-14
   OK  ts: 1 reports, 0 hidden, newest 2026-10-26
 Data freshness
-  OK  finance data updated 2026-10-26 (65 days ago)
+  OK  finance data updated 2026-10-26 (66 days ago)
 LIVE_BAD 0
 ```
 
@@ -57,9 +57,8 @@ OK   ap en "Road accident on highway" @ Krishna: 6 naming the district
       - Tipper truck plunges into Krishna River after crashing into car on Karnataka bridge; driver missing
 OK   ts en "Doctors absent at government hospital" @ Hyderabad: 1 naming the district
       - Doctor shortage, poor emergency care crippling Hyderabad government hospitals, says HRF
-OK   ts te "రైతుల ఆందోళన" @ Khammam: 2 naming the district
-      - తెలంగాణకే మోడల్​గా ఖమ్మం మిర్చి మార్కెట్ - అధునాతన హంగులతో నిర్మాణం
-      - Khammam cotton loss: ఖమ్మం జిల్లాలో నిండా మునుగుతున్న పత్తి రైతులు
+OK   ts te "రైతుల ఆందోళన" @ Khammam: 1 naming the district
+      - ఖమ్మం జిల్లాపై ‘అర్నబ్‌’ తుపాను ప్రభావం.. జిల్లా వ్యాప్తంగా మోస్తరు వర్షం
 OK   ts en "Floods damage crops" @ Warangal: 7 naming the district
       - Floods Ravage Lowlands as Uplands Face Water Scarcity in Undivided Warangal
       - Warangal, Hanamkonda Steps Up Relief Works After Floods
