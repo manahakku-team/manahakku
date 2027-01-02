@@ -1,4 +1,4 @@
-# Mana Hakku daily quality check, 2027-01-01
+# Mana Hakku daily quality check, 2027-01-02
 
 Build: b027ab5 Extend women's safety ideas drive to 2 Dec; any-problem ideas from 3 Dec
 
@@ -39,26 +39,28 @@ Register (read only)
   OK  ap: 14 reports, 0 hidden, newest 2026-11-14
   OK  ts: 1 reports, 0 hidden, newest 2026-10-26
 Data freshness
-  OK  finance data updated 2026-10-26 (67 days ago)
+  OK  finance data updated 2026-10-26 (68 days ago)
 LIVE_BAD 0
 ```
 
 ## 4. Live news check (real Google News through the register)
 ```
-OK   ap te "మాజీ సీఎం గ్రామాల్లో పర్యటించారు" @ East Godavari: 1 naming the district
+OK   ap te "మాజీ సీఎం గ్రామాల్లో పర్యటించారు" @ East Godavari: 2 naming the district
       - Gopalapuram: ఆగస్టు 5న వైఎస్సార్‌సీపీ అధినేత వైఎస్ జగన్ మోహన్ రెడ్డి పర్యటన
+      - YS Jagan Devarapalli Visit: కూటమి పాలనలో దళారుల రాజ్యం - దేవరపల్లి పొగాకు రైతుల పరామర్శలో వైఎస్
 OK   ap en "Drinking water shortage in villages" @ Guntur: 2 naming the district
       - Guntur civic body launches ₹2.7 crore summer action plan to ensure drinking water supply
       - National Watershed Conference begins in Guntur with call to strengthen rainwater harvesting
 OK   ap en "Road accident on highway" @ Krishna: 7 naming the district
-      - Road Accident: బైక్‌ను ఢీకొన్న లారీ.. బాలుడి మృతి | accident-on-pamarru-gudivada-national-highway
-      - Avanigadda Road Accident : అవనిగడ్డలో ఘోర రోడ్డు ప్రమాదం - టిప్పర్ ఢీకొని నలుగురు మృతి | Hindustan Times Telug
-      - కృష్ణాజిల్లాలో రోడ్డు ప్రమాదం.. ఆగి ఉన్న లారీని ఢీకొన్న కారు, మహిళ మృతి | krishna district car lorry accident 
-      - గన్నవరం విమానాశ్రయం వద్ద రోడ్డు ప్రమాదం.. మహిళ మృతి, ఇద్దరికి తీవ్రగాయాలు | gannavaram airport road accident s
+      - 17 Injured in Road Accident Near Pendur in NTR Krishna District
+      - Four dead in separate road accidents in NTR, Krishna districts in Andhra Pradesh
+      - Speeding car crashes into Krishna water pipeline near Nagole metro station, driver killed
+      - Overspeeding rider killed in CCTV-captured crash in Krishna district
 OK   ts en "Doctors absent at government hospital" @ Hyderabad: 1 naming the district
       - Doctor shortage, poor emergency care crippling Hyderabad government hospitals, says HRF
-OK   ts te "రైతుల ఆందోళన" @ Khammam: 1 naming the district
+OK   ts te "రైతుల ఆందోళన" @ Khammam: 2 naming the district
       - ఖమ్మం జిల్లాలో మిర్చి పంటకు పట్టిన వింత తెగులు: ట్రాక్టర్లతో దున్నేస్తున్న రైతులు
+      - Khammam cotton loss: ఖమ్మం జిల్లాలో నిండా మునుగుతున్న పత్తి రైతులు
 OK   ts en "Floods damage crops" @ Warangal: 7 naming the district
       - Floods Ravage Lowlands as Uplands Face Water Scarcity in Undivided Warangal
       - Warangal, Hanamkonda Steps Up Relief Works After Floods
